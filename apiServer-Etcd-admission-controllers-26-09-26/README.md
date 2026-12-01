@@ -1,5 +1,7 @@
 # KCD SP
 
+[YouTube](https://www.youtube.com/watch?v=L5eB6gkQRsg)
+
 ## Create a new local cluster
 
 ```bash
