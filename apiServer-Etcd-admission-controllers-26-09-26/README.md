@@ -1,6 +1,6 @@
 # KCD SP
 
-[YouTube](https://www.youtube.com/watch?v=L5eB6gkQRsg)
+[YouTube KCD São Paulo 2026 presentation](https://www.youtube.com/watch?v=L5eB6gkQRsg)
 
 ## Create a new local cluster
 
